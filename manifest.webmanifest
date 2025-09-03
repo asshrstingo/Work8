@@ -1,0 +1,11 @@
+{
+  "name": "سجل الحضور اليومي (V6.4)",
+  "short_name": "الحضور V6.4",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0f2a",
+  "theme_color": "#b55400",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
